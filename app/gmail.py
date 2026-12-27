@@ -66,6 +66,7 @@ class Gmail:
         reply["Subject"] = subject if subject.lower().startswith("re:") else f"Re: {subject}"
         reply["In-Reply-To"] = headers["message-id"]
         reply["References"] = f"{headers.get('references', '')} {headers['message-id']}".strip()
+        reply["Auto-Submitted"] = "auto-replied"
         reply.set_content(body)
         raw = base64.urlsafe_b64encode(reply.as_bytes()).decode()
         return self.users.messages().send(
