@@ -94,9 +94,9 @@ Copy-Item .env.example .env
 | `GOOGLE_CLIENT_SECRET` | Yes | — | Google OAuth client secret |
 | `GOOGLE_REFRESH_TOKEN` | Yes | — | OAuth refresh token (see step 3) |
 | `DATABASE_URL` | Yes | — | Postgres connection string (Supabase) |
-| `ANTHROPIC_API_KEY` | Later | — | Anthropic API key for Pydantic AI |
-| `CLASSIFIER_MODEL` | No | `anthropic:claude-haiku-5-5` | Model for ticket classification |
-| `AGENT_MODEL` | No | `anthropic:claude-sonnet-5-5` | Model for generating support replies |
+| `OPENAI_API_KEY` | Later | — | OpenAI API key for Pydantic AI |
+| `CLASSIFIER_MODEL` | No | `openai:gpt-6-luna` | Model for ticket classification |
+| `AGENT_MODEL` | No | `openai:gpt-6.2-sol` | Model for generating support replies |
 | `POLL_INTERVAL_SECONDS` | No | `60` (`30` in `.env.example`) | Seconds between Gmail polls |
 | `DASHBOARD_USERNAME` | No | `admin` | Planned dashboard username |
 | `DASHBOARD_PASSWORD` | No | `""` | Planned dashboard password |
